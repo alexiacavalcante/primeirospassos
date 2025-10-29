@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS</title>
+    <!--3 Internal CSS-->
+    <style>
+      p{
+       /* color: gold;*/
+        font-size: 40px;
+      }
+    </style>
+    <!--4 External CSS-->
+    <!--Cascading Style Sheets-->
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/lists.css">
+    <link rel="stylesheet" href="css/titles.css"
+</head>
+<body>
+     <!--1 Inline Css-->  
+     <h1 style="color: blue;">Mudar cor com inline</h1>
+     <h1 style="color: red;"> Outro Titulo</h1>
+
+     <!--2 Multiplas regras-->
+     <h1 style="color:purple; font-size: 50px;border-bottom: 1px solid red;">
+       Mudar cor e tamanho da fonte
+    </h1>
+
+    <!--3 Internal css-->
+    <p>Eu fui estilizado pelo internal</p>
+    <p>Mais um</p>
+    <P>E mais Outro </P>
+
+    <!--48 Sticky-->
+    <div class="sticky">
+    <span>Eu sou sticky!</span>  
+    </div>
+
+    <!--4 External css-->
+    <h3> Meu titulo verde</h3>
+
+    <!-- 5- Ordem do CSS-->
+     <p style="color:red">Ordem do css</p>
+     <p>Ordem css 2</p>
+
+     <!--6 multiplos css-->
+     <ul>
+      <li>Banana</li>
+      <li>Maçã</li>
+      <li>Abacate</li>
+     </ul>
+
+     <!--7 Desafio 2-->
+
+     <h4> Titulo do desafio 2</h4>
+     <!-- 8 classes-->
+      <p class="paragraph">Algum texto</p>
+      <p class="paragraph">Algum texto2</p>
+      <p class="paragraph">Algum texto3</p>
+
+      <!-- 9 id-->
+       <h1 id="exclusive-title"> Este é um titulo com ID</h1>
+
+      <!-- 10 multiplas regras, ordem css-->
+       <h2 id="algum-titulo" class="titulo">Algum texto 1</h2>
+       <h2 class="titulo">Algum texto 2</h2>
+       <h2> Algum texto 3</h2>
+
+       <!-- 11 nome de cor-->
+        <p class="color-name">Qualquer texto para nome de cores</p>
+
+        <!-- 12 hex-->
+         <p class="hex">Paragrafo com hex</p>
+         <p class="hex-2">Paragrafo com outra hex</p>
+
+         <!--13 Comentario sobre o hex-->
+         <p class="simple-hex">Hex simplificação</p>
+         <p class="simple-hex-2"> Hex simplificação 2</p>
+
+         <!-- 14 rgb-->
+        <p class="rgb"> Este foi estilizado com RGB</p>
+
+           <p class="mixed-rgb"> Este foi estilizado com RGB</p>
+
+           <!-- 15 RGBA-->
+            <p class="rgba"> Este foi estilizado com RGBA</p>
+         
+            <!--16 hsl-->
+            <p class="hsl"> Este foi estilizado com HSL</p>
+
+            <p class="hsl-2"> Este foi estilizado com HSL 2</p>
+   
+          <!-- 17 Background color-->
+          <p class="bg"> Mude meu Background</p>
+          <h2 class="bg-2">Outra variação de BG</h2>
+
+          <!--18 opacidade no bg-->
+          <div class="bg-opacity">
+            <p>Estou aqui!</p>
+          </div>
+      
+          <div class="bg-opacity-2">
+            <p>Estou aqui quase visivel</p>
+          </div>
+           
+          <!--19 rgba com opacity-->
+        <div class="rgba-opacity">
+          <h1>Este título precisa estar visivel</h1>
+        </div>
+
+        <!--20 bg image-->
+        <h1 class="bg-image">Este titulo tem uma imagem!</h1>
+
+        <!--21 centralizar imagem-->
+        <div class="not-centered-bg"></div>
+        <div class="centered-bg"></div>
+
+        <!--22 largura e altura-->
+        <div class="height-width"></div>
+        <div class="height-width-2"></div>
+
+        <!--23 padding-->
+        <div class="without-padding"> Este não tem padding</div>
+        <div class="padding"> Este tem padding</div>
+
+        <!--24 padding individual-->
+        <p class="padding-individual"> Este elemento tem paddings diferentes</p>
+        
+        <!-- 25 Shorthand padding-->
+       <p class="shorthand-padding">Algum texto</p>
+       <p class="shorthand-padding-2"> Algum texto 2</p>
+
+       <!-- 26 padding com width-->
+        <div class="without-border-box">
+          <p>Algum conteudo</p>
+        </div>
+        <div class="border-box">
+          <p>Algum conteudo 2</p>
+        </div>
+
+      <!--27 border-->
+      <div class="border"> Borda</div>
+      <div class="border-2">Borda 2</div>
+
+      <!--28 Borda Individual-->
+      <p class="border-left">Borda na esquerda</p>
+      <p class="border-bottom">Borda inferior</p>
+
+      <!--29 Borda Arredondada-->
+      <div class="rounded-p">Eu estou arredondado</div>
+      <div class="rounded-p-2">Eu estou arredondado</div>
+
+      <!--30 Margem-->
+      <div class="margin"> Eu tenho margem</div>
+      <div class="margin-top"> Eu tenho margem no topo</div>
+      <div class="margin-shorthand"> Eu tenho margem Shorthand</div>
+
+      <!--31 box model-->
+      <div class="box-model">
+        <P>Tenho todas as propriedades box model</P>
+      </div>
+      <!--33  text alignment-->
+      <p class="text-aligned">Alinhado a direita</p>
+      <div class="container-center">
+        <h2>Estamos centralizados</h2>
+        <p>Algum texto</p>
+      </div>
+
+      <!--34 text decoration-->
+      <p class="underline">Eu tenho um underline</p>
+      <p class="line-trough">Eu tenho um risco</p>
+      <a href="a" class="remove-underline">Sem underline</a>
+
+      <!--35 text transform-->
+      <p class="upper">Este texto é em caixa alta</p>
+      <p class="lower">ESTE É EM LOWER</p>
+
+      <!--36 letter spacing-->
+      <h2 class="spacing">Eu tenho um espaçamento maior.</h2>
+
+      <!--37 Fontes-->
+      <p class="serif">Serif fonte</p>
+      <p class="sans-serif">Sans Serif fonte</p>
+      <p class="monospace">Monospace fonte</p>
+      <p class="cursive">Cursive fonte</p>
+      <p class="fantasy">Fantasy fonte</p>
+
+      <!--38 font style-->
+      <p class="italic"> Eu estou em italico</p>
+      <p class="oblique"> Eu estou em obliquo</p>
+
+      <!--39 Font weight-->
+      <p class="thin">Eu sou mais fino</p>
+      <p class="bold">Eu estou em bold</p>
+      <p class="bolder">Eu sou a maior fonte!</p>
+
+      <!--40 Font size-->
+      <h4 class="small">Titulo pequeno</h4>
+      <h4 class="big">Titulo grande</h4>
+
+      <!--41 display-->
+      <div class="inline-box">a</div>
+      <div class="inline-box">b</div>
+      <div class="inline-box">c</div>
+      <span class="block">Teste</span>
+      <span class="block">Teste 2</span>
+
+      <!-- 42 escondendo elementos-->
+      <p class="invisible">Me encontre se puder</p>
+
+      <!--43 static-->
+      <div class="static">
+        <span>Eu soou estatico!</span>
+      </div>
+      
+      <!--44 relative-->
+      <div class="relative">
+        <span>Eu sou relativo</span>
+      </div>
+      <p>Eu sou um Paragrafo</p>
+
+      <!--45 Absolute-->
+      <div class="absolute">
+        <span>Eu sou absoluto</span>
+      </div>
+      <p>Eu sou um Paragrafo</p>
+
+      <!--46 Relative com absolute-->
+      <div class="relative-container">
+        <div class="absolute-1"></div>
+        <div class="absolute-2"></div>
+      </div>
+
+      <!--47 fixed-->
+      <div class="fixed">
+        <span>Estou fixo</span>
+      </div>
+      <!--48 z-index-->
+       <div class="relative-container">
+        <div class="absolute-3"></div>
+        <div class="absolute-4"></div>
+        <div class="absolute-5"></div>
+      </div>      
+    </body>
+</html>

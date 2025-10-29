@@ -1,0 +1,74 @@
+html {
+    font-family: Helvetica;
+    background-color: lightblue;
+}
+
+.container {
+    max-width: 1100px;
+    font-size: medium;
+    font-style: oblique;
+    color: black;
+    background-color: white;
+    margin: 50px auto;
+    padding: 20px 50px;
+}
+
+
+ .titulo-2 {
+    font-size: 40px;
+    color:rgb(45, 45, 141);
+     text-align: center;
+    font-family: Georgia;
+     text-transform: uppercase;
+ }
+ .titulo-3 {
+    font-size: 15px;
+    text-align: center;
+    font-style: italic;
+ }
+ .featured-image {
+     text-align: center;
+     margin-top: 30px;
+ }
+
+ .img {
+    height: 400px;
+    width: 400px;
+ }
+
+ .ponte {
+    text-align: center;
+    font-style: oblique;
+    
+ }
+ .biography-container { 
+    padding: 25px 0;
+    margin: 25px 0;
+    border-top: 1px dashed #ddd;
+    border-bottom: 1px dashed #ddd;}
+   
+.frase-efeito {
+    background-color:rgb(49, 160, 197);
+    padding: 10px;
+    text-align: center;
+    font-size: 20px;
+}   
+.criador {
+    font-weight: bold;
+}
+     
+
+ .curiosities-container {
+    height: 30px;
+ }
+
+ .moreinfo-container {
+    text-align: center;
+ }
+ .info {
+      text-decoration: underline;
+ }
+
+ .texto-3 {
+    background-color: lightblue;
+ }
